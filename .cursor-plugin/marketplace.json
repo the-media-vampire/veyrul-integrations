@@ -1,0 +1,13 @@
+{
+  "name": "veyrul-plugins",
+  "owner": {
+    "name": "Veyrul"
+  },
+  "plugins": [
+    {
+      "name": "veyrul-media",
+      "source": "./integrations/media-guides",
+      "description": "Find evidence and open full guides for media production."
+    }
+  ]
+}

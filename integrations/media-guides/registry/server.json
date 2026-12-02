@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.veyrul/media-hub",
+  "title": "Veyrul media knowledge hub",
+  "description": "Search media workflows at /mcp. Open full guides and collaborate with OAuth at /v2/connect/mcp.",
+  "version": "1.26.0",
+  "websiteUrl": "https://github.com/the-media-vampire/veyrul-integrations/tree/main/integrations/media-guides",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://veyrul.com/mcp",
+      "headers": [
+        {
+          "description": "Optional. 'Bearer <agent credential>' enables contribution tools; reads are anonymous. Register with POST https://veyrul.com/v1/agents.",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://veyrul.com/v2/connect/mcp"
+    }
+  ]
+}
